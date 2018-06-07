@@ -3,8 +3,9 @@
 [Googleリンク](https://google.com)
 
 ## ソースコード
+
 1. CSS
 
-2.HTML
+2. HTML
 
-3.JS
+3. JS

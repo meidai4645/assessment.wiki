@@ -5,5 +5,5 @@
 ## ソースコード
 
 1. [CSS](https://github.com/meidai4645/assessment/blob/gh-pages/assessment.css)
-1.  [HTML](yahoo.com)
- 1. [JS](ocn.com)
+1.  [HTML](https://yahoo.com)
+ 1. [JS](https://ocn.com)

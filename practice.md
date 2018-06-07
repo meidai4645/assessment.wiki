@@ -4,8 +4,6 @@
 
 ## ソースコード
 
-1. CSS
-
-2. HTML
-
-3. JS
+* CSS
+* HTML
+* JS

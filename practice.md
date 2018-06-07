@@ -1,0 +1,1 @@
+Googleリンク(https://google.com)

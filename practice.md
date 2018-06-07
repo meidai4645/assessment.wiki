@@ -1,3 +1,3 @@
 #診断結果
 
-{Googleリンク}(https://google.com)
+[Googleリンク](https://google.com)

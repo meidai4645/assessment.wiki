@@ -1,3 +1,3 @@
-#-見出し１
+#診断結果
 
 {Googleリンク}(https://google.com)
